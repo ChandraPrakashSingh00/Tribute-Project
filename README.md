@@ -1,9 +1,23 @@
+# Tribute Website
 
----
+A simple and meaningful Tribute Website created to honor and celebrate the life, achievements, and contributions of an inspiring personality. The website presents important information through an elegant layout with a clean and responsive design.
 
-### 📝 Tips:
-- Screenshot links ko aap [https://imgur.com](https://imgur.com) ya GitHub CDN se replace kar sakte ho.
-- `your-username` ko apne GitHub username se replace karna na bhoolna.
-- `chandraprakash@example.com` ko apne email se replace kar dena.
+## ✨ Features
+- Dedicated tribute page
+- Profile image and introduction
+- Biography and life journey
+- Major achievements and contributions
+- Timeline of important events
+- Inspirational quotes
+- Responsive design
+- Clean and user-friendly interface
 
-Agar chaho to mai aapke liye ek **Live GitHub Page (gh-pages deploy)** guide bhi bana sakta hoon. Batayein agar chahiye?
+## 🛠️ Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## 🎯 Objective
+To create a digital tribute that highlights the journey, achievements, and legacy of an inspiring personality while practicing frontend web development skills.
+
+**Tagline:** "Celebrating a Life. Remembering a Legacy."
